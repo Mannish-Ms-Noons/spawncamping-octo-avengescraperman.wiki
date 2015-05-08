@@ -6,6 +6,8 @@ At the moment, we have a basic Express app set up.  The server does all the heav
 
 The project will have multiple parts.  This is a preliminary rundown of the modules we've discussed so far.
 
+Today we want to discuss these parts, decide who's working on what, then get to coding.
+
 ## Options Chain Scraping
 Using Google's API to grab options chains for large swathes of stock tickers.  This data is then used to calculate volatility. This can be done in JS.
 
